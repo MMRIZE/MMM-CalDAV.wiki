@@ -35,6 +35,7 @@ You will see something like this.
 
 6. Then configure the `MMM-CalDAV` module and the `calendar` module like this.
 <img width="626" alt="image" src="https://github.com/user-attachments/assets/b8bb354d-dc4c-47e3-943a-1618895aa866">
+
 > Carefully See the configuration of the `calendar` module.
 
 7. Then run the MagicMirror. 
@@ -46,7 +47,9 @@ If CalDAV calendars would be success to be derived, the log will say something l
 ``` 
 And there be files to be hosted in the `service` directory like these;
 <img width="547" alt="image" src="https://github.com/user-attachments/assets/53210a01-5179-4430-925c-ceec9663c476">
+
 > I have two calendars, `My Calendar` and `test`, so there would be 2 hidden ics files generated, `service/.SYNOLOGY_My_20Calendar.ics` and `service/.SYNOLOGY_test.ics`.
+
 > But the real URL consumed by the `calendar` module would be `http://localhost:8080/CALDAV/SYNOLOGY_test.ics`, don't be confused.
 
 8. Rerun the MM again. Now on the screen, your hosting calendar will be served.
