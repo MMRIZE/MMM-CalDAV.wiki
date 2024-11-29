@@ -1,6 +1,6 @@
 Welcome to the MMM-CalDAV wiki!
 
-[Step-By-Step Tutorial]
+# [[Step-By-Step Tutorial]]
 1. Install
 ```sh
 cd <Your MagicMirror directory>/modules
