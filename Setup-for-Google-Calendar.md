@@ -24,6 +24,7 @@ https://console.cloud.google.com
 ![cd5](https://github.com/user-attachments/assets/0b4aa24f-9149-4c8f-bfec-49cd0fe73663)
 
 Now you will have a `JSON` file with a long name.
+
 <img width="119" alt="image" src="https://github.com/user-attachments/assets/413d27b3-8009-4e52-b780-7c3eb7f5571d">
 
 Move that file into your `MMM-CalDAV` directory and rename it as `credentials.json`
