@@ -23,17 +23,52 @@ https://console.cloud.google.com
 
 ![cd5](https://github.com/user-attachments/assets/0b4aa24f-9149-4c8f-bfec-49cd0fe73663)
 
-Now you will have a `JSON` file with a long name.
-
-<img width="119" alt="image" src="https://github.com/user-attachments/assets/413d27b3-8009-4e52-b780-7c3eb7f5571d">
-
-Move that file into your `MMM-CalDAV` directory and rename it as `credentials.json`
+You don't have to download `JSON` file. You will need only `ClientId` and `ClientSecret`.
 
 
-## 4. Setup OAuth Consent Screen (If you need)
+
+## 4. Setup OAuth Consent Screen (If you need it)
 ### a. Step 1
 ![cd4](https://github.com/user-attachments/assets/9f8bfa9a-723f-456f-b0bc-59c62ad4b447)
 
 ### b. Step 2
+> For `Scope`, you don't have to do anything.
+> But for `Test Users`, you have to register a user account (Who has Google calendars)
+
+![cd8](https://github.com/user-attachments/assets/ddac8651-6570-47be-963c-afcee42d0d0d)
+
+> Now you can return to [3. Create credentials](#3-create-credentials)
 
 
+## 5. Authentication
+> In the shell, execute the `google_auth.js`. It might have some `deprecation warning,` but ignore it. (no harm)
+
+![image](https://github.com/user-attachments/assets/27accba3-8141-4c93-96e9-e6b713b7a2a6)
+
+> This will open a browser. Continue to allow the permission that this module needs.
+
+![image](https://github.com/user-attachments/assets/7228423a-5468-4352-8dc7-852c949ec1b4)
+
+![image](https://github.com/user-attachments/assets/65599e6a-b80a-400d-bf4c-2180094008e8)
+> It's OK. Don't worry about this. This means your app is just `test` mode, not publicly published. (And you don't want it.)
+> Continue on.
+
+![image](https://github.com/user-attachments/assets/b10656a7-9319-4024-b25c-c4c9caca03b4)
+> Select All permission then continue.
+> You will get a `refresh token`.
+
+![cd6](https://github.com/user-attachments/assets/08b5ca1c-8633-4631-b186-ccabe2fa3a8c)
+
+
+## 6. Setup `.env` again
+> Open and fill `refreshToken` FIELD.
+
+![cd7](https://github.com/user-attachments/assets/87ce57e4-6716-46ab-979a-c6876142484a)
+
+
+## 7. Configuration
+![image](https://github.com/user-attachments/assets/aa9bdd1a-b19a-4853-87a2-765161dbe62f)
+
+
+## 8. Finish!
+<img width="292" alt="image" src="https://github.com/user-attachments/assets/edcf06dd-9133-4409-b877-dd8ae0f02491">
