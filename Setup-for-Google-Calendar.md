@@ -21,10 +21,16 @@ https://console.cloud.google.com
 
 ![image](https://github.com/user-attachments/assets/d8cce85a-6298-486b-a763-f257b160ce4f)
 
-![cd5](https://github.com/user-attachments/assets/0b4aa24f-9149-4c8f-bfec-49cd0fe73663)
+![cd9](https://github.com/user-attachments/assets/d47ef9b4-6942-408e-903c-6611b75d49be)
 
-You don't have to download `JSON` file. You will need only `ClientId` and `ClientSecret`.
+> You don't have to download `JSON` file. You will need only `ClientId` and `ClientSecret`.
 
+> Open `.env` file then fill the properties;
+
+
+![cd10](https://github.com/user-attachments/assets/34c36d95-eb7b-4d26-86a3-d00e04f2cbc8)
+
+> Save the `.env` file, then Jump to [5. Authentification](#5-authentification)
 
 
 ## 4. Setup OAuth Consent Screen (If you need it)
@@ -40,7 +46,7 @@ You don't have to download `JSON` file. You will need only `ClientId` and `Clien
 > Now you can return to [3. Create credentials](#3-create-credentials)
 
 
-## 5. Authentication
+## 5. Authentification
 > In the shell, execute the `google_auth.js`. It might have some `deprecation warning,` but ignore it. (no harm)
 
 ![image](https://github.com/user-attachments/assets/27accba3-8141-4c93-96e9-e6b713b7a2a6)
