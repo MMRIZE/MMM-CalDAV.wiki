@@ -1,6 +1,6 @@
 ### `2.1.1` (2024-11-30)
 - ADD: Revealing URL on `google_auth` script to open the browser by hand.
-- ADD: Description of hidden properties of config.
+- ADD: Description of hidden properties of config. (#9)
 - ADD: `eslint` things
 - UPDATE: some dependencies 
 
